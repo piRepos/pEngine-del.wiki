@@ -1,3 +1,4 @@
+![pengine-recovered](https://user-images.githubusercontent.com/17594867/29499238-42d33b50-860d-11e7-8b44-984fa7b08a7a.png)
 Si tratta di un framework scritto in C# che comprende molte delle funzionalità base per creare videogiochi.
 pEngine si pone come obbiettivo quello di mettere a disposizione un ambiente di programmazione
 in cui sia facile debuggare il gioco e rendere facile la gestione di tutte le risorse richieste
