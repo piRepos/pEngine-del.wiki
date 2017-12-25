@@ -1,4 +1,4 @@
-# pEgnine
+# pEngine
 
 Si tratta di un framework scritto in C# che comprende molte delle funzionalità base per creare videogiochi.
 pEngine si pone come obbiettivo quello di mettere a disposizione un ambiente di programmazione
