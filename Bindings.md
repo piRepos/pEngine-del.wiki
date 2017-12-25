@@ -1,5 +1,3 @@
-# Binding
-
 Il binding di variabili può essere effettuato solamente fra classi di tipo `pObject` mediante
 il metodo `Bind`.
 
