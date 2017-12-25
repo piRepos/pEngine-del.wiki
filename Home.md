@@ -47,7 +47,9 @@ Alcune di queste funzionalità potrebbero essere rimosse in futuro o potrebbero 
 		- Commands & messages transmission
 		- File tranfer
 - Resources
-	- Phisical file layer abstraction
+	- ✓ Phisical file layer abstraction
+	- ✓ Dependency
+	- ✓ Resource
 	- Resource manager
 	- Game loader
 - Framework
